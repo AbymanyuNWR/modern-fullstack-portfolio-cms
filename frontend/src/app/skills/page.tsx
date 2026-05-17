@@ -1,0 +1,27 @@
+"use client";
+
+import { motion } from "framer-motion";
+import { SkillSection } from "@/components/home/SkillSection";
+
+export default function SkillsPage() {
+  return (
+    <div className="pt-48 pb-32 px-6">
+      <div className="max-w-7xl mx-auto">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          className="mb-20"
+        >
+          <h1 className="text-7xl font-black mb-8 tracking-tighter glow-text">
+            My <span className="text-vibrant">Expertise</span>
+          </h1>
+          <p className="text-2xl text-slate-400 max-w-3xl font-medium leading-relaxed">
+            Kombinasi antara strategi pemasaran digital, psikologi penjualan, dan pemahaman teknis informatika.
+          </p>
+        </motion.div>
+
+        <SkillSection />
+      </div>
+    </div>
+  );
+}

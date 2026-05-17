@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary-dark: #020617;
+  --color-navy: #0f172a;
+  --color-blue-electric: #3b82f6;
+  --color-cyan-vibrant: #06b6d4;
+  --color-accent-blue: #60a5fa;
+  
+  --font-heading: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+:root {
+  --background: #020617;
+  --foreground: #ffffff; /* Solid Opaque White */
+  --card: #0f172a;
+  --card-foreground: #ffffff;
+  --popover: #020617;
+  --popover-foreground: #ffffff;
+  --primary: #3b82f6;
+  --primary-foreground: #ffffff;
+  --secondary: #1e293b;
+  --secondary-foreground: #ffffff;
+  --muted: #1e293b;
+  --muted-foreground: #cbd5e1; /* Lighter opaque muted text */
+  --accent: #1e293b;
+  --accent-foreground: #ffffff;
+  --destructive: #7f1d1d;
+  --destructive-foreground: #f8fafc;
+  --border: #334155; /* More visible border */
+  --input: #1e293b;
+  --ring: #3b82f6;
+  --radius: 1.5rem;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: #ffffff !important; /* Force solid white */
+}
+
+.text-vibrant {
+  color: #60a5fa; /* Solid color instead of gradient if gradient feels transparent */
+  font-weight: 900;
+}
+
+.glass-card {
+  background: #0f172a; /* Solid background instead of transparent glass */
+  border: 1px solid #334155;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.glow-text {
+  text-shadow: 0 0 15px rgba(59, 130, 246, 0.4);
+}
+
+.card-hover-premium {
+  transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.card-hover-premium:hover {
+  transform: translateY(-8px);
+  border-color: #3b82f6;
+  background: #1e293b;
+}
+
+/* 100% Opaque High Contrast */
+.text-primary-white {
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+.text-secondary-white {
+  color: #e2e8f0 !important; /* Solid light grey */
+  opacity: 1 !important;
+}
+
+.badge-solid {
+  background: #1e293b;
+  border: 1px solid #3b82f6;
+  color: #60a5fa;
+}

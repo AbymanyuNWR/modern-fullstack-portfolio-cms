@@ -1,0 +1,14 @@
+.env
+.env.*
+backend/.env
+backend/.env.*
+!backend/.env.example
+ackend/vendor/
+frontend/node_modules/
+frontend/.next/
+
+backend/storage/framework/sessions/*
+backend/storage/logs/*.log
+
+*.log
+.DS_Store
